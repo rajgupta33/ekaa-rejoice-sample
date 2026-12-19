@@ -1,4 +1,4 @@
-export type ServiceCategory = "all" | "birthdays" | "styling" | "corporate" | "production";
+export type ServiceCategory = "all" | "birthdays" | "styling" | "corporate" | "production" | "workshops" | "gifting";
 
 export type ServiceItem = {
   id: string;
@@ -21,6 +21,8 @@ export const SERVICE_FILTER_TABS: { id: ServiceCategory; label: string }[] = [
   { id: "styling", label: "Decor & Balloons" },
   { id: "corporate", label: "Corporate" },
   { id: "production", label: "Entertainment & Setup" },
+  { id: "workshops", label: "Creative Workshops" },
+  { id: "gifting", label: "Corporate Gifting" },
 ];
 
 export const QUICK_OFFER_STRIP = [
@@ -48,6 +50,8 @@ export const QUICK_OFFER_STRIP = [
     subtitle: "Sound, lighting & curated settings",
     filter: "production" as ServiceCategory,
   },
+  { id: "strip-workshops", title: "Creative Workshops", subtitle: "Art, terrariums & hands-on experiences", filter: "workshops" as ServiceCategory },
+  { id: "strip-gifting", title: "Corporate Gifting", subtitle: "Considered gifts for teams & clients", filter: "gifting" as ServiceCategory },
 ];
 
 // Only Verified/Confirmed Ekaa Rejoice offerings are published (`verifiedForPublication: true`).
@@ -123,7 +127,7 @@ export const SERVICES: ServiceItem[] = [
     category: "production",
     categoryLabel: "Experiences",
     description:
-      "Invite a teddy bear mascot to your party for greetings, dancing and photos with your guests.",
+      "Bring celebrations to life with interactive party entertainment, greetings, dancing and photo moments with a teddy bear mascot. Tell us what suits your occasion.",
     image: "/imagery/services/entertainment.webp",
     imageAlt:
       "Evening celebration table aglow with candlelight, champagne glasses, and joyful guests beneath festive balloon styling",
@@ -148,5 +152,31 @@ export const SERVICES: ServiceItem[] = [
     verifiedForPublication: true,
     featured: true,
     relatedWorkFilter: "corporate",
+  },
+  {
+    id: "S09",
+    title: "Creative Workshops",
+    category: "workshops",
+    categoryLabel: "Hands-on experiences",
+    description: "Art, terrarium-making and thoughtful creative activities for private gatherings, team events and celebrations. Explore a format tailored to your group.",
+    image: "/imagery/services/creative-workshops.webp",
+    imageAlt: "Illustrative creative workshop table with terrariums and art supplies",
+    whatsappLabel: "Plan a Creative Workshop",
+    whatsappService: "Creative Workshops",
+    verifiedForPublication: true,
+    featured: true,
+  },
+  {
+    id: "S10",
+    title: "Corporate Gifting",
+    category: "gifting",
+    categoryLabel: "Thoughtful gifts",
+    description: "Curated gifting concepts for employees, clients, milestones and events. Share your budget, recipients and occasion to explore the packaging and contents.",
+    image: "/imagery/services/corporate-gifting.webp",
+    imageAlt: "Illustrative premium corporate gift boxes with coordinated ribbons",
+    whatsappLabel: "Explore Corporate Gifting",
+    whatsappService: "Corporate Gifting",
+    verifiedForPublication: true,
+    featured: true,
   },
 ];

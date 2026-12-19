@@ -6,7 +6,7 @@ export const SITE_CONFIG = {
   tagline: "Beautifully imagined. Thoughtfully brought to life.",
   descriptor: "Event Styling & Celebrations in Dubai",
   // Replace with verified production URL before launch
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://ekaa-rejoice.com",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://www.ekaarejoice.com",
   locationLabel: "Dubai, United Arab Emirates",
   instagramHandle: "@ekaa_rejoice",
   instagramUrl: "https://www.instagram.com/ekaa_rejoice/",
@@ -22,7 +22,7 @@ export function getOrganizationJsonLd() {
     "@type": "Organization",
     name: SITE_CONFIG.name,
     description:
-      "Event styling and celebrations including birthdays, signature balloon art, sound and lighting, entertainment, event furniture, and corporate events in Dubai.",
+      "Event styling and celebrations including birthdays, signature balloon art, sound and lighting, entertainment, event furniture, creative workshops, corporate gifting, and corporate events in Dubai.",
     url: SITE_CONFIG.url,
     logo: `${SITE_CONFIG.url}/brand/official-logo.png`,
     telephone: SITE_CONFIG.telephoneE164,

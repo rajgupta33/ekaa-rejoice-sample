@@ -116,7 +116,7 @@ export function ExperienceSection({
             // Row 1 right: index 1 (col-span-3), index 2 (col-span-3)
             // Row 2 right: index 3 (col-span-6)
             // Row 3: index 4 (col-span-6), index 5 (col-span-6)! That makes a 100% flush, zero-gap 12-column editorial mosaic!
-            if (isAllMosaic && (index === 4 || index === 5)) {
+            if (isAllMosaic && (index >= 4)) {
               gridSpan = "lg:col-span-6";
               imageAspect = "aspect-[4/3.6] lg:aspect-[16/10]";
             }

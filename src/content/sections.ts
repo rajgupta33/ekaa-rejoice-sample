@@ -30,7 +30,7 @@ export const ABOUT_CONTENT = {
   heading: "Designed with heart. Remembered with joy.",
   paragraphs: [
     "At Ekaa Rejoice, we believe the most memorable events begin with a feeling. A sense of wonder. A reason to gather. A moment you wish could last a little longer.",
-    "We bring creative styling and thoughtful details together to make those moments feel extraordinary. From birthday celebrations and signature balloon art to immersive lighting, entertainment and corporate events, our focus is on designing experiences that feel personal, joyful and beautifully considered.",
+    "We bring creative styling and thoughtful details together to make those moments feel extraordinary. From birthday celebrations and signature balloon art to immersive lighting, entertainment, creative workshops and corporate gifting, our focus is on designing experiences that feel personal, joyful and beautifully considered.",
     "Every celebration has its own story. Our role is to help bring yours to life.",
   ],
   caption: "Every detail tells a story.",

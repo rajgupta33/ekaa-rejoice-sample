@@ -9,7 +9,7 @@ export const FAQS: FAQItem[] = [
     id: "faq-events",
     question: "What events does Ekaa Rejoice help with?",
     answer:
-      "We create birthday celebrations and private-event experiences, and offer corporate events, signature balloon styling, immersive sound and lighting, entertainment, and event furniture. Share your occasion with us and we will help identify the right approach.",
+      "We create birthday celebrations and private-event experiences, and offer corporate events, signature balloon styling, immersive sound and lighting, entertainment, creative workshops, corporate gifting, and event furniture. Share your occasion with us and we will help identify the right approach.",
   },
   {
     id: "faq-custom-theme",
@@ -33,7 +33,7 @@ export const FAQS: FAQItem[] = [
     id: "faq-corporate",
     question: "Do you offer corporate event styling?",
     answer:
-      "Yes. Corporate events are a core part of Ekaa Rejoice's services, covering team gatherings, hospitality lounges, lighting, and event furniture. Contact us with your occasion, guest estimate, and venue details.",
+      "Yes. Corporate events and curated gifting are a core part of Ekaa Rejoice's services, covering team gatherings, hospitality lounges, lighting, and event furniture. Contact us with your occasion, guest estimate, and venue details.",
   },
   {
     id: "faq-standalone",

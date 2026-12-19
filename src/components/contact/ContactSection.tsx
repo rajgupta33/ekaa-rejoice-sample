@@ -19,6 +19,8 @@ const EVENT_TYPE_OPTIONS = [
   "Corporate Events",
   "Sound & Lighting",
   "Entertainment",
+  "Creative Workshops",
+  "Corporate Gifting",
   "Event Furniture",
   "Private Celebration",
 ];
